@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sabor & Saber - Blog de Gastronomia</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f8f9fa;
+        }
+
+        header {
+            background-color: #2c3e50;
+            color: #fff;
+            padding: 2rem 1rem;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        nav {
+            background-color: #e74c3c;
+            display: flex;
+            justify-content: center;
+            list-style: none;
+            padding: 0.8rem 0;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin: 0 1rem;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #f1c40f;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 2rem;
+        }
+
+        article {
+            background: #fff;
+            padding: 1.5rem;
+            border-radius: 8px;
+            margin-bottom: 2rem;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+
+        article h2 {
+            color: #2c3e50;
+            margin-bottom: 0.5rem;
+        }
+
+        .post-meta {
+            font-size: 0.85rem;
+            color: #7f8c8d;
+            margin-bottom: 1rem;
+        }
+
+        .post-img {
+            width: 100%;
+            height: 250px;
+            background-color: #e0e0e0;
+            border-radius: 5px;
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #777;
+        }
+
+        aside {
+            background: #fff;
+            padding: 1.5rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+            height: fit-content;
+        }
+
+        aside h3 {
+            color: #e74c3c;
+            margin-bottom: 1rem;
+            border-bottom: 2px solid #f1f1f1;
+            padding-bottom: 0.5rem;
+        }
+
+        aside ul {
+            list-style: none;
+        }
+
+        aside li {
+            margin-bottom: 0.8rem;
+        }
+
+        aside a {
+            color: #333;
+            text-decoration: none;
+        }
+
+        aside a:hover {
+            color: #e74c3c;
+        }
+
+        footer {
+            text-align: center;
+            padding: 1.5rem;
+            background-color: #2c3e50;
+            color: #fff;
+            margin-top: 2rem;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Sabor & Saber</h1>
+        <p>Explorando a arte, a história e a ciência da alta e boa gastronomia</p>
+    </header>
+
+    <nav>
+        <a href="#">Início</a>
+        <a href="#">Técnicas</a>
+        <a href="#">Cozinha do Mundo</a>
+        <a href="#">História dos Pratos</a>
+        <a href="#">Sobre</a>
+    </nav>
+
+    <div class="container">
+        <main>
+            <article>
+                <div class="post-img">[ Imagem: Ingredientes frescos e temperos ]</div>
+                <h2>A Arte do Umami: Entendendo o Quinto Sabor</h2>
+                <div class="post-meta">Publicado em 20 de Agosto • Por Chef Gabriel</div>
+                <p>Muito além do doce, salgado, azedo e amargo, o umami traz profundidade e complexidade aos pratos. Presente em alimentos como queijos curados, cogumelos e tomates assados, esse sabor transforma ingredientes simples em experiências inesquecíveis.</p>
+            </article>
+
+            <article>
+                <div class="post-img">[ Imagem: Panelas em fogo alto ]</div>
+                <h2>Por que Reação de Maillard Muda o Gosto dos Alimentos?</h2>
+                <div class="post-meta">Publicado em 18 de Agosto • Por Redação</div>
+                <p>O segredo por trás daquela casquinha dourada do pão ou do selamento perfeito de uma carne está na química. A reação de Maillard ocorre entre aminoácidos e açúcares sob calor, criando centenas de novos compostos aromáticos.</p>
+            </article>
+        </main>
+
+        <aside>
+            <h3>Categorias</h3>
+            <ul>
+                <li><a href="#">• Gastronomia Molecular</a></li>
+                <li><a href="#">• Clássicos Internacionais</a></li>
+                <li><a href="#">• Harmonização e Bebidas</a></li>
+                <li><a href="#">• Utensílios Indispensáveis</a></li>
+            </ul>
+
+            <h3 style="margin-top: 2rem;">Destaques da Semana</h3>
+            <ul>
+                <li><a href="#">Guia dos 5 Molhos-Mãe da Culinária Francesa</a></li>
+                <li><a href="#">A evolução do Pão Artesanal ao longo dos séculos</a></li>
+            </ul>
+        </aside>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Sabor & Saber - Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+</html>
